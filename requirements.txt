@@ -1,0 +1,5 @@
+google-genai
+google-adk
+rich
+pytest
+python-dotenv
